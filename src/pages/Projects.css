@@ -1,0 +1,131 @@
+.projects-page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.projects-header {
+  margin-bottom: 0.25rem;
+}
+
+.projects-heading {
+  margin: 0 0 0.4rem;
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+.projects-subheading {
+  margin: 0;
+  font-size: 0.97rem;
+  color: #6b7280;
+}
+
+/* ── Project Card ── */
+.project-card {
+  background: #ffffff;
+  border: 1px solid #e8e8f0;
+  border-radius: 12px;
+  padding: 1.75rem 2rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.project-card:hover {
+  box-shadow: 0 6px 20px rgba(45, 58, 140, 0.1);
+  transform: translateY(-2px);
+}
+
+.project-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.project-title {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  flex: 1;
+}
+
+.project-date {
+  font-size: 0.82rem;
+  color: #fff;
+  background: #2d3a8c;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  white-space: nowrap;
+  font-weight: 500;
+  flex-shrink: 0;
+}
+
+.project-description {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #374151;
+  line-height: 1.7;
+}
+
+/* ── Tags ── */
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.project-tag {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #4b5563;
+  background: #f3f4f6;
+  border: 1px solid #e5e7eb;
+  padding: 0.2rem 0.65rem;
+  border-radius: 12px;
+}
+
+/* ── GitHub button ── */
+.github-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  align-self: flex-start;
+  text-decoration: none;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #ffffff;
+  background: #1a1a2e;
+  padding: 0.5rem 1.1rem;
+  border-radius: 8px;
+  transition: background 0.2s, transform 0.15s;
+  margin-top: 0.25rem;
+}
+
+.github-btn:hover {
+  background: #2d3a8c;
+  transform: translateY(-1px);
+}
+
+.github-icon {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+/* ── Responsive ── */
+@media (max-width: 540px) {
+  .project-header {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .project-card {
+    padding: 1.25rem 1.25rem;
+  }
+}
